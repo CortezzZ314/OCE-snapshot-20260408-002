@@ -1,0 +1,7 @@
+OCE PACKAGE RUN REPORT
+====================
+Input CSV: C:\Users\JoeyL\Desktop\Archie\Joey\Package\data\sample_data.csv
+Encoded OCE: C:\Users\JoeyL\Desktop\Archie\Joey\Package\output\sample_encoded.oce
+Decoded CSV: C:\Users\JoeyL\Desktop\Archie\Joey\Package\output\sample_decoded.csv
+Rows processed: 11
+Primes used per column: [13, 13]

@@ -1,0 +1,4 @@
+Rows: 32562
+Input: raw\adult.csv
+OCE: C:\Users\JoeyL\Desktop\Archie\Joey\Package\output\adult_encoded.oce
+Decoded: C:\Users\JoeyL\Desktop\Archie\Joey\Package\output\adult_decoded.csv

@@ -1,0 +1,8 @@
+OCE Package Report
+==================
+Rows processed: 11
+CSV input: data\sample_data.csv
+Encoded OCE output: C:\Users\JoeyL\Desktop\Archie\Joey\Package\output\sample_data_encoded.oce
+Decoded CSV output: C:\Users\JoeyL\Desktop\Archie\Joey\Package\output\sample_data_decoded.csv
+Dictionary build time: 0.00 sec
+Demo random manipulations performed: 3
